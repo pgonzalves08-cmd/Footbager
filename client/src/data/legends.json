@@ -1,0 +1,35 @@
+[
+  {
+    "id": "leg-1",
+    "name": "Lionel Messi",
+    "nationality": "Argentina",
+    "clubOrStatus": "LEGEND",
+    "peakEra": "2011-12",
+    "position": "RW",
+    "rating": 97,
+    "isLegend": true,
+    "leagues": ["LA_LIGA", "CHAMPIONS_LEAGUE"]
+  },
+  {
+    "id": "leg-2",
+    "name": "Paolo Maldini",
+    "nationality": "Italy",
+    "clubOrStatus": "LEGEND",
+    "peakEra": "1994-95",
+    "position": "CB",
+    "rating": 95,
+    "isLegend": true,
+    "leagues": ["SERIE_A", "CHAMPIONS_LEAGUE"]
+  },
+  {
+    "id": "leg-3",
+    "name": "Zinedine Zidane",
+    "nationality": "France",
+    "clubOrStatus": "LEGEND",
+    "peakEra": "2001-02",
+    "position": "CAM",
+    "rating": 95,
+    "isLegend": true,
+    "leagues": ["LA_LIGA", "SERIE_A", "CHAMPIONS_LEAGUE"]
+  }
+]

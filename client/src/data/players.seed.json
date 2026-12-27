@@ -1,0 +1,52 @@
+[
+  {
+    "id": "live-1",
+    "name": "Pedri",
+    "nationality": "Spain",
+    "clubOrStatus": "Barcelona",
+    "position": "CM",
+    "rating": 88,
+    "isLegend": false,
+    "leagues": ["LA_LIGA", "CHAMPIONS_LEAGUE"]
+  },
+  {
+    "id": "live-2",
+    "name": "Bukayo Saka",
+    "nationality": "England",
+    "clubOrStatus": "Arsenal",
+    "position": "RW",
+    "rating": 89,
+    "isLegend": false,
+    "leagues": ["PREMIER_LEAGUE", "CHAMPIONS_LEAGUE"]
+  },
+  {
+    "id": "live-3",
+    "name": "Alisson Becker",
+    "nationality": "Brazil",
+    "clubOrStatus": "Liverpool",
+    "position": "GK",
+    "rating": 89,
+    "isLegend": false,
+    "leagues": ["PREMIER_LEAGUE", "CHAMPIONS_LEAGUE"]
+  },
+  {
+    "id": "live-4",
+    "name": "Alessandro Bastoni",
+    "nationality": "Italy",
+    "clubOrStatus": "Inter",
+    "position": "CB",
+    "rating": 87,
+    "isLegend": false,
+    "leagues": ["SERIE_A", "CHAMPIONS_LEAGUE"]
+  },
+  {
+    "id": "live-5",
+    "name": "Florian Wirtz",
+    "nationality": "Germany",
+    "clubOrStatus": "Bayer Leverkusen",
+    "position": "CAM",
+    "rating": 88,
+    "isLegend": false,
+    "leagues": ["BUNDESLIGA", "CHAMPIONS_LEAGUE"]
+  }
+]
